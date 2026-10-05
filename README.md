@@ -1,6 +1,6 @@
 # Personal Website
 
-Hi I'm Taure! This will be my personal website where I will showcase my projects, studies, and progress mainly in cybersecurity.
+Hi I'm Oxi! This will be my personal website where I will showcase my projects, studies, and progress mainly in cybersecurity.
 
 ## Status
 
